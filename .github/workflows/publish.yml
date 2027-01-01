@@ -56,7 +56,7 @@ jobs:
             runner: ubuntu-latest
           - platform: linux/arm64
             suffix: arm64
-            runner: ubuntu-24.04-arm
+            runner: ubuntu-26.04-arm
     # Each architecture is built natively on its own runner (no QEMU emulation).
     runs-on: ${{ matrix.runner }}
     if: ${{ startsWith(github.ref_name, 'puppeteer-v') || github.event_name == 'workflow_dispatch' }}
